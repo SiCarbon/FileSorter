@@ -13,6 +13,7 @@ icon_work/
 bin/
 obj/
 .vs/
+_release/
 *.user
 *.suo
 
