@@ -17,7 +17,9 @@
 
 ## 直接运行
 
-把 `dist` 整个文件夹下载下来，双击 `FileSorter.exe`。别只把 exe 单独拎出来，同目录这几个文件是配套的：
+不想看源码，直接下打包好的：[FileSorter-v1.0.0.zip](https://github.com/SiCarbon/FileSorter/releases/download/v1.0.0/FileSorter-v1.0.0.zip)（545 KB，解压即用）。
+
+或者把 `dist` 整个文件夹下载下来，双击 `FileSorter.exe`。别只把 exe 单独拎出来，同目录这几个文件是配套的：
 
 ```
 dist/
