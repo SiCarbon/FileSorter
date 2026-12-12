@@ -1,0 +1,26 @@
+# 运行时生成
+设置.ini
+设置.json
+规则.json
+归类日志/
+OCR缓存/
+截图/
+图标缓存/
+错误日志.txt
+
+# 开发文件
+icon_work/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
